@@ -1,0 +1,38 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Catarina Calvinho"
+  description: "Research, reflections, readings and book reviews."
+  site-url: "https://catarinacalvinho.github.io"   # change when the domain is ready
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: reflections.qmd
+        text: Reflections
+      - href: readings.qmd
+        text: Readings
+      - href: reviews.qmd
+        text: Reviews
+    right:
+      - icon: envelope
+        href: "mailto:your.email@unilu.ch"
+        aria-label: Email
+      - text: ORCID
+        href: "https://orcid.org/0000-0000-0000-0000"
+  page-footer:
+    left: "© Catarina Calvinho"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [litera, styles.scss]
+    toc: false
+    smooth-scroll: true
+    fontsize: 1.05em
+    linestretch: 1.6

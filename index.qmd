@@ -1,0 +1,23 @@
+---
+title: "Catarina Calvinho"
+subtitle: "PhD researcher, University of Lucerne"
+about:
+  template: trestles
+  # image: images/profile.jpg   # remove the # after uploading your photo
+  links:
+    - icon: envelope
+      text: Email
+      href: "mailto:your.email@unilu.ch"
+    - text: ORCID
+      href: "https://orcid.org/0000-0000-0000-0000"
+---
+
+[WRITE HERE: a short bio in your own words. Who you are, what you research, where you are based.]
+
+## Currently
+
+[WRITE HERE: what you are working on now.]
+
+## Interests
+
+[WRITE HERE: a few keywords or a short list.]

@@ -1,0 +1,10 @@
+---
+title: "Reflections"
+subtitle: "Notes on research, method and the PhD process."
+listing:
+  contents: reflections
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+---

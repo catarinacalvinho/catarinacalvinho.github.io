@@ -1,0 +1,17 @@
+---
+title: "Research"
+---
+
+## PhD project
+
+[WRITE HERE: a short description of your PhD within the TRACES project.]
+
+## Publications
+
+[WRITE HERE: list of publications. Example format:]
+
+- Calvinho, C. (Year). Title. *Journal*. [link]
+
+## Talks and presentations
+
+[WRITE HERE]

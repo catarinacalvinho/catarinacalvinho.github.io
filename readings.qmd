@@ -1,0 +1,10 @@
+---
+title: "Readings"
+subtitle: "What I am reading and listening to: articles, blog posts, podcasts."
+listing:
+  contents: readings
+  sort: "date desc"
+  type: table
+  fields: [date, title, categories]
+  categories: true
+---

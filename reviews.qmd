@@ -1,0 +1,9 @@
+---
+title: "Reviews"
+subtitle: "Books, fiction and non-fiction."
+listing:
+  contents: reviews
+  sort: "date desc"
+  type: grid
+  categories: true
+---
